@@ -135,3 +135,17 @@ VS Code.
 Teil der Weiterbildung Data Science & AI. Bearbeitet haben wir die Fallstudie zu
 dritt und gemeinsam präsentiert. Hier liegt mein Teil: Zeitverlauf,
 Saisonalität und Datenqualität.
+
+---
+
+## Kontakt
+
+**LinkedIn:** [florianmagerl](https://linkedin.com/in/florianmagerl)
+**GitHub:** [@MagerlF](https://github.com/MagerlF)
+**Web:** [magerldigitalsolutions.de](https://magerldigitalsolutions.de)
+
+---
+
+Weitere Fallstudien:
+[eniac-ab-test](https://github.com/MagerlF/eniac-ab-test) ·
+[magist-case-study](https://github.com/MagerlF/magist-case-study)
